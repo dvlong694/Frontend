@@ -1,2 +1,1 @@
-# Frontend
-Using html css javascript
+Phần này để luyện tập html css javascript
